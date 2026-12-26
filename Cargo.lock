@@ -56,6 +56,7 @@ dependencies = [
 [[package]]
 name = "cocapn-core"
 version = "0.1.0"
+source = "git+https://github.com/SuperInstance/cocapn-core.git?rev=bd21bdd5952d6e843872597fc3b706e697816d78#bd21bdd5952d6e843872597fc3b706e697816d78"
 dependencies = [
  "log",
  "thiserror",

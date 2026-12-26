@@ -9,7 +9,7 @@ serde = { version = "1", features = ["derive"], optional = true }
 thiserror = "1"
 log = "0.4"
 chrono = { version = "0.4", features = ["serde"] }
-cocapn-core = { path = "/tmp/cocapn-core" }
+cocapn-core = { git = "https://github.com/SuperInstance/cocapn-core.git", rev = "bd21bdd5952d6e843872597fc3b706e697816d78" }
 
 [features]
 default = []
